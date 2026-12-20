@@ -42,6 +42,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-
 .store-badge:hover { transform: translateY(-1px); opacity: .9; }
 .store-badge:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 .store-badge img { height: 48px; width: auto; }
+/* 안드로이드 출시 전 자리. 누를 수 없으므로 흐리게 둔다. 출시하면 Google Play 배지로 바꾼다. */
+.stores { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.store-soon { display: inline-flex; align-items: center; box-sizing: border-box; height: 48px; padding: 0 18px; border: 1px dashed var(--line); border-radius: 10px; color: var(--mist); font-size: 15px; white-space: nowrap; cursor: default; }
+.get .stores { justify-content: center; }
+.get .store-soon { height: 52px; }
 .get { padding: 96px 0 104px; text-align: center; }
 .get .get-icon { border-radius: 22%; box-shadow: 0 18px 50px rgba(0,0,0,.45); margin: 0 auto 22px; display: block; }
 .get h2 { margin: 0 0 8px; }
@@ -249,6 +254,8 @@ section.tour { padding-bottom: 0; }
   .story { margin-bottom: 0; gap: 3px; }
   .story li { font-size: 15px; }
   .hero-scene .store-badge img { height: 40px; }
+  .hero-scene .stores { margin-top: 10px; }
+  .hero-scene .store-soon { height: 40px; padding: 0 14px; font-size: 14px; }
   .hero-scene .demo { padding: 14px 14px 12px; }
   .hero-scene .grid { gap: 4px; }
   .hero-scene .hint { display: none; }
